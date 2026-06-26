@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<!-- saved from url=(0242)file:///Users/yvonne.liu/Library/Application%20Support/Claude/local-agent-mode-sessions/1afeecc2-092a-4fbe-9847-688f46388e96/83314129-ce6a-47e0-9d0e-d47547376741/local_c5aa5d6e-7207-4aa5-8295-2c13e15649e6/outputs/haleys_creator_challenge.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HALEYS Beauty Creator Challenge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./HALEYS Beauty Creator Challenge_files/css2" rel="stylesheet">
+<style>
+  :root {
+    --cream:       #FAF8F4;
+    --warm-white:  #FDF9F5;
+    --charcoal:    #1C1A18;
+    --mid:         #4A4540;
+    --muted:       #9A8E85;
+    --border:      #E8E0D8;
+    --rose:        #C4869A;
+    --rose-light:  #F2E4E9;
+    --rose-dark:   #8B4F63;
+    --sand:        #C8A882;
+    --sand-light:  #F5EDE2;
+    --sand-dark:   #8B6A42;
+    --gold:        #C9A96E;
+    --tier1-bg:    #2B1F22;
+    --tier2-bg:    #1F1C28;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #E8E4E0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 24px;
+    font-family: 'DM Sans', system-ui, sans-serif;
+  }
+  .canvas {
+    width: 800px;
+    height: 1560px;
+    background: var(--cream);
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* ── TOP ACCENT BAR ── */
+  .top-bar {
+    height: 3px;
+    background: linear-gradient(90deg, var(--rose) 0%, var(--sand) 50%, var(--rose) 100%);
+  }
+
+  /* ── HERO ── */
+  .hero {
+    padding: 44px 56px 36px;
+    background: var(--cream);
+    border-bottom: 1px solid var(--border);
+    position: relative;
+  }
+
+  .campaign-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    border: 1px solid var(--rose);
+    border-radius: 40px;
+    padding: 5px 14px;
+    margin-bottom: 18px;
+  }
+  .campaign-pill-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--rose);
+  }
+  .campaign-pill-text {
+    font-size: 10px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    color: var(--rose-dark);
+  }
+
+  .brand-name {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+
+  .hero-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 68px;
+    font-weight: 500;
+    letter-spacing: -1px;
+    line-height: 72px;
+    color: var(--charcoal);
+    margin-bottom: 14px;
+  }
+  .hero-title em {
+    font-style: italic;
+    color: var(--rose-dark);
+  }
+
+  .hero-sub {
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--mid);
+    line-height: 23px;
+    max-width: 480px;
+  }
+
+  /* ── DATES ── */
+  .dates-row {
+    display: flex;
+    border-bottom: 1px solid var(--border);
+  }
+  .date-cell {
+    flex: 1;
+    padding: 20px 56px;
+  }
+  .date-cell + .date-cell {
+    border-left: 1px solid var(--border);
+  }
+  .date-label {
+    font-size: 10px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--muted);
+    margin-bottom: 5px;
+  }
+  .date-value {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--charcoal);
+    letter-spacing: -0.3px;
+  }
+
+  /* ── MAIN CONTENT ── */
+  .body {
+    padding: 36px 56px 0;
+  }
+
+  .section-overline {
+    font-size: 10px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    color: var(--muted);
+    margin-bottom: 18px;
+  }
+
+  /* ── TIER CARDS ── */
+  .tiers {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 26px;
+  }
+
+  .tier-card {
+    flex: 1;
+    border-radius: 16px;
+    padding: 26px 22px 22px;
+    position: relative;
+    overflow: hidden;
+  }
+  .tier-card.t1 {
+    background: var(--tier1-bg);
+    color: #fff;
+  }
+  .tier-card.t2 {
+    background: var(--tier2-bg);
+    color: #fff;
+  }
+
+  /* subtle texture overlay */
+  .tier-card::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 180px; height: 180px;
+    border-radius: 50%;
+    opacity: 0.07;
+  }
+  .t1::before { background: var(--rose); }
+  .t2::before { background: var(--sand); }
+
+  .tier-accent-bar {
+    height: 2px;
+    border-radius: 2px;
+    margin-bottom: 18px;
+    width: 40px;
+  }
+  .t1 .tier-accent-bar { background: var(--rose); }
+  .t2 .tier-accent-bar { background: var(--sand); }
+
+  .tier-label {
+    font-size: 10px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    opacity: 0.6;
+  }
+
+  .tier-prize {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 56px;
+    font-weight: 600;
+    letter-spacing: -2px;
+    line-height: 58px;
+    color: #fff;
+    margin-bottom: 2px;
+  }
+  .t1 .tier-prize { color: #fff; }
+  .t2 .tier-prize { color: #E8D8C0; }
+
+  .tier-sub {
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    opacity: 0.55;
+    margin-bottom: 18px;
+  }
+
+  .tier-divider {
+    height: 1px;
+    background: rgba(255,255,255,0.08);
+    margin-bottom: 14px;
+  }
+
+  .tier-type {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 6px;
+  }
+
+  .tier-desc {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    opacity: 0.6;
+    margin-bottom: 16px;
+  }
+
+  .tier-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.07);
+    border-radius: 20px;
+    padding: 5px 11px;
+    font-size: 10px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.8;
+  }
+  .tier-badge-dot {
+    width: 5px; height: 5px;
+    border-radius: 50%;
+  }
+  .t1 .tier-badge-dot { background: var(--rose); }
+  .t2 .tier-badge-dot { background: var(--sand); }
+
+  /* ── MIN REQUIREMENT ── */
+  .min-req {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: var(--sand-light);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 28px;
+  }
+  .min-req-icon {
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    background: var(--sand);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 15px;
+  }
+  .min-req-text {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--mid);
+    line-height: 19px;
+  }
+  .min-req-text strong {
+    color: var(--charcoal);
+    font-weight: 600;
+  }
+
+  /* ── DIVIDER ── */
+  .ornament-divider {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 26px;
+  }
+  .ornament-line {
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+  .ornament-dot {
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: var(--rose);
+  }
+
+  /* ── FEATURED PRODUCTS ── */
+  .products-section {
+    margin-bottom: 26px;
+  }
+  .products-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .product-card {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+  }
+  .product-img-wrap {
+    position: relative;
+    height: 190px;
+    overflow: hidden;
+  }
+  .product-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+  .product-img-wrap.new-bg { background: var(--rose-light); }
+  .product-img-wrap.hero-bg { background: var(--sand-light); }
+  .product-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+  }
+  .badge-new { background: var(--rose); color: #fff; }
+  .badge-hero { background: var(--sand); color: #fff; }
+  .product-info {
+    padding: 12px 14px 14px;
+  }
+  .product-name {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--charcoal);
+    line-height: 1.3;
+  }
+  .product-tagline {
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 3px;
+  }
+
+  /* ── CONTENT REQUIREMENTS ── */
+  .req-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+    margin-bottom: 30px;
+  }
+  .req-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    font-size: 13px;
+    color: var(--mid);
+    line-height: 18px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 14px;
+  }
+  .req-item.full { grid-column: 1 / -1; }
+  .req-check {
+    font-size: 13px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .req-item.yes .req-check { color: #6E9E7A; }
+  .req-item.no .req-check { color: #C47070; }
+
+  /* ── FOOTER ── */
+  .footer {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    padding: 18px 56px 26px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--cream);
+  }
+  .footer-handle {
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--muted);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  /* Pattern logo — small, bottom right */
+  .pattern-logo {
+    width: 100px;
+    height: auto;
+    opacity: 0.35;
+  }
+</style>
+</head>
+<body>
+<div class="canvas">
+
+  <div class="top-bar"></div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="brand-name">HALEYS Beauty</div>
+    <div class="campaign-pill">
+      <div class="campaign-pill-dot"></div>
+      <span class="campaign-pill-text">Deals For You Days · June 2026</span>
+    </div>
+    <h1 class="hero-title">Creator <em>Challenge</em></h1>
+    <p class="hero-sub">Post authentic content, grow your audience, and earn real cash. Five prizes — one campaign.</p>
+  </div>
+
+  <!-- DATES -->
+  <div class="dates-row">
+    <div class="date-cell">
+      <div class="date-label">📅 Campaign Window</div>
+      <div class="date-value">June 25 – July 5, 2026</div>
+    </div>
+    <div class="date-cell">
+      <div class="date-label">🏆 Total Winners</div>
+      <div class="date-value">5 Creators</div>
+    </div>
+  </div>
+
+  <!-- BODY -->
+  <div class="body">
+
+    <div class="section-overline">Two ways to win</div>
+
+    <!-- TIERS -->
+    <div class="tiers">
+
+      <div class="tier-card t1">
+        <div class="tier-accent-bar"></div>
+        <div class="tier-label">Tier 1 · GMV</div>
+        <div class="tier-prize">$500</div>
+        <div class="tier-sub">Gift Card · 2 Winners</div>
+        <div class="tier-divider"></div>
+        <div class="tier-type">Top GMV</div>
+        <div class="tier-desc">Drive $500+ in sales from a single video during the campaign period.</div>
+        <div class="tier-badge">
+          <div class="tier-badge-dot"></div>
+          Min. $500 GMV / video
+        </div>
+      </div>
+
+      <div class="tier-card t2">
+        <div class="tier-accent-bar"></div>
+        <div class="tier-label">Tier 2 · Views</div>
+        <div class="tier-prize">$200</div>
+        <div class="tier-sub">Gift Card · 3 Winners</div>
+        <div class="tier-divider"></div>
+        <div class="tier-type">Video Views</div>
+        <div class="tier-desc">Hit 10K+ views on a single video during the campaign period.</div>
+        <div class="tier-badge">
+          <div class="tier-badge-dot"></div>
+          Min. 10K views / video
+        </div>
+      </div>
+
+    </div>
+
+    <!-- MIN REQ -->
+    <div class="min-req">
+      <div class="min-req-icon">✦</div>
+      <div class="min-req-text"><strong>To qualify:</strong> Post a minimum of 2 videos featuring any HALEYS Beauty TikTok Shop product during the campaign window.</div>
+    </div>
+
+    <div class="ornament-divider">
+      <div class="ornament-line"></div>
+      <div class="ornament-dot"></div>
+      <div class="ornament-line"></div>
+    </div>
+
+    <!-- FEATURED PRODUCTS -->
+    <div class="products-section">
+      <div class="section-overline">Featured products</div>
+      <div class="products-grid">
+
+        <div class="product-card">
+          <div class="product-img-wrap new-bg">
+            <img src="./HALEYS Beauty Creator Challenge_files/PDP_Assets_Arm_Swatches.png" alt="Re-blur Velvet Matte Lip Cream swatches" crossorigin="anonymous">
+            <div class="product-badge badge-new">✦ New</div>
+          </div>
+          <div class="product-info">
+            <div class="product-name">Re-blur Velvet Matte Lip Cream</div>
+            <div class="product-tagline">Petal · Nectar · Saffron</div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrap hero-bg">
+            <img src="./HALEYS Beauty Creator Challenge_files/Re-wind_Light_Medium_Warm.png" alt="Re-wind Full Coverage Concealer" crossorigin="anonymous">
+            <div class="product-badge badge-hero">★ Hero</div>
+          </div>
+          <div class="product-info">
+            <div class="product-name">Re-wind Full Coverage Concealer</div>
+            <div class="product-tagline">+ Free Makeup Sponge</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CONTENT REQUIREMENTS -->
+    <div class="section-overline">Content requirements</div>
+    <div class="req-grid">
+      <div class="req-item yes">
+        <span class="req-check">✓</span>
+        <span>Clearly show the product on camera</span>
+      </div>
+      <div class="req-item yes">
+        <span class="req-check">✓</span>
+        <span>Talk about the key product benefits</span>
+      </div>
+      <div class="req-item yes">
+        <span class="req-check">✓</span>
+        <span>Tag <strong>@haleysbeauty</strong> in your post</span>
+      </div>
+      <div class="req-item yes">
+        <span class="req-check">✓</span>
+        <span>Mentioning discounts is OK</span>
+      </div>
+      <div class="req-item no full">
+        <span class="req-check">✗</span>
+        <span>Discount-only videos won't count toward any challenge</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-handle">@haleysbeauty · tiktok shop</div>
+    <!-- Pattern logo -->
+    <svg class="pattern-logo" viewBox="0 0 675 135.7" xmlns="http://www.w3.org/2000/svg">
+      <g>
+        <path fill="#1C1A18" d="M81.55,0.99L0.99,81.55c-1.32,1.32-1.32,3.47,0,4.8l19.84,19.84c1.32,1.32,3.47,1.32,4.8,0l80.56-80.56c1.32-1.32,1.32-3.47,0-4.8L86.35,0.99C85.02-0.33,82.88-0.33,81.55,0.99z"></path>
+        <path fill="#1C1A18" d="M114.73,34.17L67.37,81.54c-1.32,1.32-1.32,3.47,0,4.8l19.84,19.84c1.32,1.32,3.47,1.32,4.8,0l47.36-47.36c1.32-1.32,1.32-3.47,0-4.8l-19.84-19.84C118.2,32.85,116.05,32.85,114.73,34.17z"></path>
+        <path fill="#1C1A18" d="M254.36,64.21c0,24.35-18.47,42.98-40.69,42.98c-12.74,0-22.39-5.23-28.6-13.73v40.25c0,1.1-0.89,2-2,2h-13.65c-1.1,0-2-0.89-2-2V25.35c0-1.1,0.89-2,2-2h13.65c1.1,0,2,0.89,2,2v9.77c6.21-8.66,15.85-13.89,28.6-13.89C235.9,21.23,254.36,40.02,254.36,64.21z M236.71,64.21c0-15.2-11.11-26.15-25.82-26.15c-14.71,0-25.82,10.95-25.82,26.15c0,15.2,11.11,26.15,25.82,26.15C225.6,90.35,236.71,79.4,236.71,64.21z"></path>
+        <path fill="#1C1A18" d="M347.84,25.35v77.71c0,1.1-0.89,2-2,2h-13.65c-1.1,0-2-0.89-2-2v-9.77c-6.21,8.66-15.85,13.89-28.6,13.89c-22.22,0-40.69-18.79-40.69-42.98c0-24.35,18.46-42.98,40.69-42.98c12.74,0,22.39,5.23,28.6,13.73v-9.6c0-1.1,0.89-2,2-2h13.65C346.95,23.35,347.84,24.25,347.84,25.35z M330.19,64.21c0-15.2-11.11-26.15-25.82-26.15s-25.82,10.95-25.82,26.15c0,15.2,11.11,26.15,25.82,26.15S330.19,79.4,330.19,64.21z"></path>
+        <path fill="#1C1A18" d="M493.81,91.01c9.04,0,15.99-3.75,20.09-8.81c0.61-0.75,1.69-0.91,2.52-0.42l11.12,6.5c1.02,0.59,1.33,1.95,0.62,2.89c-7.59,10.04-19.37,16.03-34.51,16.03c-26.96,0-44.45-18.46-44.45-42.98c0-24.18,17.48-42.98,43.14-42.98c24.35,0,41.02,19.61,41.02,43.14c0,2.45-0.33,5.07-0.65,7.35h-65.04C470.44,84.47,480.74,91.01,493.81,91.01z M515.54,57.34c-2.45-14.05-12.75-20.1-23.37-20.1c-13.24,0-22.22,7.84-24.67,20.1H515.54z"></path>
+        <path fill="#1C1A18" d="M675,54.89v48.17c0,1.1-0.89,2-2,2h-13.65c-1.1,0-2-0.89-2-2V56.69c0-12.42-7.19-18.96-18.3-18.96c-11.6,0-20.75,6.86-20.75,23.53v41.8c0,1.1-0.89,2-2,2h-13.65c-1.1,0-2-0.89-2-2V25.35c0-1.1,0.89-2,2-2h13.65c1.1,0,2,0.89,2,2v8.46c5.39-8.5,14.22-12.58,25.33-12.58C661.93,21.23,675,33.65,675,54.89z"></path>
+        <path fill="#1C1A18" d="M583.58,21.88c-10.29,0-20.26,4.09-25.16,15.2V25.35c0-1.1-0.89-2-2-2h-13.65c-1.1,0-2,0.89-2,2v77.71c0,1.1,0.89,2,2,2h13.65c1.1,0,2-0.89,2-2V63.88c0-18.3,13.28-22.88,25.16-22.88h6.15c1.1,0,2-0.89,2-2V23.88c0-1.1-0.89-2-2-2H583.58z"></path>
+        <path fill="#1C1A18" d="M397.4,40.35c1.1,0,2-0.89,2-2v-13c0-1.1-0.89-2-2-2h-21V2c0-1.1-0.89-2-2-2h-13.65c-1.1,0-2,0.89-2,2v78.96c0,16.77,8.09,24.83,24.97,24.83l13.68-0.01c1.1,0,2-0.9,2-2V91.42c0-1.1-0.9-2-2-2c-2.84,0-8.3-0.01-10.5-0.01c-8.05,0-10.5-2.09-10.5-9.85V40.35H397.4z"></path>
+        <path fill="#1C1A18" d="M445.33,40.35c1.1,0,2-0.89,2-2v-13c0-1.1-0.89-2-2-2h-21V2c0-1.1-0.89-2-2-2h-13.65c-1.1,0-2,0.89-2,2v78.96c0,16.77,8.09,24.83,24.97,24.83l13.68-0.01c1.1,0,1.99-0.9,1.99-2V91.42c0-1.1-0.9-2-2-2c-2.84,0-8.3-0.01-10.5-0.01c-8.05,0-10.5-2.09-10.5-9.85V40.35H445.33z"></path>
+      </g>
+    </svg>
+  </div>
+
+</div>
+
+
+</body></html>
